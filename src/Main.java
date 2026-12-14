@@ -1,4 +1,4 @@
-package assignment_1;
+package assignment_1.src;
 
 public class Main {
     public static void main(String[] args) {

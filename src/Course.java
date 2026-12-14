@@ -1,4 +1,4 @@
-package assignment_1;
+package assignment_1.src;
 
 public class Course {
     private String courseName;

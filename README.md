@@ -55,8 +55,8 @@ It also has three static methods for the array part:
 From the `src` folder:
 
 ```
-javac assignment_1/*.java
-java assignment_1.Main
+javac *.java
+java Main
 ```
 
 Or just run `Main` in IntelliJ IDEA.
